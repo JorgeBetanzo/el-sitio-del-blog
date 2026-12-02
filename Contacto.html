@@ -1,21 +1,87 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Stack Overflowers</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="contacto.css" rel="stylesheet">
 </head>
 
 <body>
-  Hello world
 
-  <!--
-  This script places a badge on your repl's full-browser view back to your repl's cover
-  page. Try various colors for the theme: dark, light, red, orange, yellow, lime, green,
-  teal, blue, blurple, magenta, pink!
-  -->
-  <script src="https://replit.com/public/js/replit-badge-v2.js" theme="dark" position="bottom-right"></script>
+    <header>
+        <nav>
+            <img src="Logo.jpg" alt="Stack Overflowers" class="nav-icon" />
+            <a href="Main.html">Inicio</a>
+            <a href="Contacto.html" class="active">Contacto</a>
+            <a href="AboutUs.html">Sobre Nosotros</a>
+            <img src="Logo.jpg" alt="Stack Overflowers" class="nav-icon" />
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contáctanos</h2>
+        <p class="contact-intro">
+            ¿Tienes una duda, una idea o quieres unirte a la comunidad? Escríbenos y te respondemos lo antes posible.
+        </p>
+
+        <div class="contact-grid">
+
+            <!-- Columna izquierda: datos directos -->
+            <section class="content-card contact-info">
+                <h3>Datos directos</h3>
+
+                <ul class="feature-list contact-list">
+                    <li><strong>Correo:</strong> hello@example.com</li>
+                    <li><strong>Teléfono:</strong> +52 (555) 123-4567</li>
+                    <li><strong>Dirección:</strong> Calle Web 123, Suite 100</li>
+                    <li><strong>Horario:</strong> Lun–Vie, 9:00 – 17:00</li>
+                </ul>
+            </section>
+
+            
+            <section class="content-card contact-form-card">
+                <h3>Envíanos un mensaje</h3>
+
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <select id="subject" name="subject">
+                            <option>Quiero unirme a la comunidad</option>
+                            <option>Tengo una duda</option>
+                            <option>Propuesta de colaboración</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-send">Enviar mensaje</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Stack Overflowers. Todos los derechos reservados.</p>
+        <p>Diseñadores: Osvaldo M. H., Omar, Bryan, Jorge B.</p>
+    </footer>
 </body>
 
 </html>
