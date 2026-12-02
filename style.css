@@ -163,3 +163,132 @@ html {
             font-size: 14px;
         }
   /*osvaldo M. H*/
+
+ /* Estilos de la página de contacto */
+
+:root {
+    --nav-bg: #000;
+    --accent-gold: #fff;     
+    --card-bg: #000;
+    --text-main: #fff;
+    --text-muted: #fff;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+body {
+    background: #fff;
+}
+
+/* Logo en escala de grises para que respete la paleta */
+.nav-icon {
+    filter: grayscale(1);
+}
+
+footer {
+    border-top: 1px solid #fff;
+}
+
+/* Título de la página sobre fondo blanco */
+main > h2 {
+    color: #000;
+    text-shadow: none;
+}
+
+.contact-intro {
+    text-align: center;
+    color: #000;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* Dos columnas: datos a la izquierda, formulario a la derecha */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.contact-grid .content-card {
+    margin-bottom: 0;
+    border: 2px solid #000;
+}
+
+.contact-grid h3 {
+    color: #fff;
+    text-shadow: none;
+}
+
+/* Lista de datos */
+ul.contact-list li {
+    background: transparent;
+    border: 1px solid #fff;
+    border-left: 4px solid #fff;
+}
+
+ul.contact-list li::before {
+    content: "■";
+    font-size: 12px;
+    color: #fff;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    background: #fff;
+    color: #000;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+.btn-send {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    background: #fff;
+    color: #000;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-send:hover,
+.btn-send:focus-visible {
+    background: #000;
+    color: #fff;
+}
+
+@media (max-width: 800px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
