@@ -7,11 +7,11 @@ html {
 
         :root {/*Variables de color y estilo*/
             --bg-gradient: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
-            --nav-bg: #0066ff;
+            --nav-bg: #0a2d61; /*0a2d61*/
             --accent-gold: #ff5e00;
             --text-main: #ffffff;
             --text-muted: #ffffff;
-            --card-bg: #0066ff;
+            --card-bg: #0a2d61;
             --shadow: 0 10px 30px rgb(255, 255, 255);
         }
 
@@ -35,7 +35,7 @@ html {
 
         nav {/*contenedor de los enlaces de navegacion*/
             display: flex;
-            justify-content: center;
+            justify-content: end;
             align-items: center;
             padding: 15px 20px;
             gap: 15px;
