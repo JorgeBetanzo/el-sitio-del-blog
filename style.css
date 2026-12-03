@@ -7,11 +7,11 @@ html {
 
         :root {/*Variables de color y estilo*/
             --bg-gradient: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
-            --nav-bg: #0066ff;
+            --nav-bg: #0a2d61; /*0a2d61*/
             --accent-gold: #ff5e00;
             --text-main: #ffffff;
             --text-muted: #ffffff;
-            --card-bg: #0066ff;
+            --card-bg: #0a2d61;
             --shadow: 0 10px 30px rgb(255, 255, 255);
         }
 
@@ -35,7 +35,7 @@ html {
 
         nav {/*contenedor de los enlaces de navegacion*/
             display: flex;
-            justify-content: center;
+            justify-content: end;
             align-items: center;
             padding: 15px 20px;
             gap: 15px;
@@ -155,7 +155,7 @@ html {
 
 
         footer {/*pie de pagina*/
-            background-color: var(--nav-bg);
+            background-color: #101A32;;
             padding: 25px 20px;
             text-align: center;
             border-top: 1px solid rgba(255,215,0,0.1);
@@ -167,7 +167,7 @@ html {
  /* Estilos de la página de contacto */
 
 :root {
-    --nav-bg: #000;
+    --nav-bg: #101A32;
     --accent-gold: #fff;     
     --card-bg: #000;
     --text-main: #fff;
@@ -176,7 +176,7 @@ html {
 }
 
 body {
-    background: #fff;
+    background: #f6f2f8;
 }
 
 /* Logo en escala de grises para que respete la paleta */
@@ -190,13 +190,13 @@ footer {
 
 /* Título de la página sobre fondo blanco */
 main > h2 {
-    color: #000;
+    color: #101A32;
     text-shadow: none;
 }
 
 .contact-intro {
     text-align: center;
-    color: #000;
+    color: #101A32;
     max-width: 600px;
     margin: 0 auto 30px;
 }
@@ -211,7 +211,8 @@ main > h2 {
 
 .contact-grid .content-card {
     margin-bottom: 0;
-    border: 2px solid #000;
+    border: 2px solid #101A32;
+    background-color: #101A32;
 }
 
 .contact-grid h3 {
@@ -222,14 +223,14 @@ main > h2 {
 /* Lista de datos */
 ul.contact-list li {
     background: transparent;
-    border: 1px solid #fff;
-    border-left: 4px solid #fff;
+    border: 1px solid #7544E8;
+    border-left: 4px solid #7544E8;
 }
 
 ul.contact-list li::before {
     content: "■";
     font-size: 12px;
-    color: #fff;
+    color: #7544E8;
 }
 
 .form-group {
@@ -253,7 +254,7 @@ ul.contact-list li::before {
     font-family: inherit;
     font-size: 16px;
     background: #fff;
-    color: #000;
+    color: #101A32;
 }
 
 .form-group textarea {
@@ -264,17 +265,17 @@ ul.contact-list li::before {
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-    outline: 3px solid #fff;
+    outline: 3px solid #7544E8;
     outline-offset: 3px;
 }
 
 .btn-send {
     width: 100%;
     padding: 14px;
-    border: 2px solid #fff;
+    border: 2px solid #7544E8;
     border-radius: 8px;
-    background: #fff;
-    color: #000;
+    background: #7544E8;
+    color: #fff;
     font-size: 17px;
     font-weight: 700;
     cursor: pointer;
