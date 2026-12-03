@@ -1,174 +1,231 @@
 html {
     height: 100%;
     width: 100%;
-  }
+}
+
 
 /*Osvaldo M. H*/
 
-        :root {/*Variables de color y estilo*/
-            --bg-gradient: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
-            --nav-bg: #0a2d61; /*0a2d61*/
-            --accent-gold: #ff5e00;
-            --text-main: #ffffff;
-            --text-muted: #ffffff;
-            --card-bg: #0a2d61;
-            --shadow: 0 10px 30px rgb(255, 255, 255);
-        }
+ :root {
+    /*Variables de color y estilo*/
+    --bg-gradient: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
+    --nav-bg: #0a2d61;
+    /*0a2d61*/
+    --accent-gold: #ff5e00;
+    --text-main: #ffffff;
+    --text-muted: #ffffff;
+    --card-bg: #0a2d61;
+    --shadow: 0 10px 30px rgb(255, 255, 255);
+}
 
-        * { box-sizing: border-box; margin: 0; padding: 0; } /*Reseteo de margenes y paddings*/
-
-        body {/*Estilo del cuerpo de la pagina*/
-            background:#ffeeeea7;
-            font-family: 'Segoe UI', sans-serif;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-
-        header {/*barra de navegacion*/
-            background-color: var(--nav-bg);
-            box-shadow: var(--shadow);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        nav {/*contenedor de los enlaces de navegacion*/
-            display: flex;
-            justify-content: end;
-            align-items: center;
-            padding: 15px 20px;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        nav a {/*estilo de los enlaces de navegacion*/
-            color: var(--text-main);
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 17px;
-            font-weight: 600;
-            position: relative;
-            transition: color 0.3s ease;
-        }
-
-        nav a:hover, nav a.active { color: var(--accent-gold); }/*efecto de hover y activo en los enlaces de navegacion*/
-
-        nav a::after {/*efecto de subrayado en los enlaces de navegacion*/
-            content: '';
-            position: absolute;
-            width: 0; height: 2px;
-            bottom: -5px; left: 0;
-            background-color: var(--accent-gold);
-            transition: width 0.3s ease;
-        }
-
-        nav a:hover::after, nav a.active::after { width: 100%; }/*efecto de subrayado en los enlaces de navegacion al hacer hover o estar activo*/
-
-        .nav-icon {/*icono de la barra de navegacion*/
-            width: 40px; height: 40px;
-            border-radius: 50%;
-        }
-
-        main {/*contenedor*/
-            max-width: 1000px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 40px 20px;
-            flex: 1;
-        }
-
-        .logo-container {/*contenedor del logo*/
-            text-align: center;
-            margin: 30px 0;
-        }
-
-        .logo-container img {/*logo de la pagina*/
-            width: 800px; height: 100px;
-          border-radius: 16px;
-            object-fit: cover;
-        }
-        #img2 {/*imagen secundaria*/
-            
-            width: 100%;
-            max-width: 600px;
-            border-radius: 16px;
-            margin: 20px 0;
-            box-shadow: var(--shadow);
-        }
-
-        h1, h2, h3 {/*estilo de los encabezados*/
-            font-family: 'Montserrat', sans-serif;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--accent-gold);
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
-            text-align: center;
-        }
-
-        h2 { font-size: 28px; margin: 30px 0 15px; }/*encabezado de seccion*/
-        h3 { font-size: 22px; margin-bottom: 20px; color: #fff; }/*subencabezado de seccion*/
-
-        .content-card {/*contenedor de la informacion*/
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 35px;
-            box-shadow: var(--shadow);
-            border: 1px solid rgb(255, 106, 0);
-            margin-bottom: 30px;
-        }
-
-        p {/*parrafo de texto*/
-            color: var(--text-muted);
-            line-height: 1.8;
-            font-size: 17px;
-            margin-bottom: 20px;
-        }
-
-        ul.feature-list {/*lista de caracteristicas*/
-            list-style: none;
-            margin: 20px 0;
-
-           
-        }
-
-        ul.feature-list li {/*elementos de la lista*/
-            background: rgba(255, 215, 0, 0.05);
-            padding: 15px 20px;
-            margin: 15px 0;
-            border-radius: 8px;
-            color: #fff;
-            position: relative;
-            
-            padding-left: 45px;
-            border-left: 4px solid rgb(255, 42, 0);
-        }
-
-        ul.feature-list li::before {/*icono de la lista*/
-          
-            content:"💻";
-            position: absolute;
-            left: 15px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
 
-        footer {/*pie de pagina*/
-            background-color: var(--nav-bg);
-            padding: 25px 20px;
-            text-align: center;
-            border-top: 1px solid rgba(255,215,0,0.1);
-            color: var(--text-muted);
-            font-size: 14px;
-        }
-  /*osvaldo M. H*/
+/*Reseteo de margenes y paddings*/
 
- /* Estilos de la página de contacto */
+body {
+    /*Estilo del cuerpo de la pagina*/
+    background: #ffeeeea7;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    /*barra de navegacion*/
+    background-color: var(--nav-bg);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    /*contenedor de los enlaces de navegacion*/
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    /*estilo de los enlaces de navegacion*/
+    color: var(--text-main);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 17px;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--accent-gold);
+}
+
+
+/*efecto de hover y activo en los enlaces de navegacion*/
+
+nav a::after {
+    /*efecto de subrayado en los enlaces de navegacion*/
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--accent-gold);
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+
+/*efecto de subrayado en los enlaces de navegacion al hacer hover o estar activo*/
+
+.nav-icon {
+    /*icono de la barra de navegacion*/
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+-------->main {
+    /*contenedor*/
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex: 1;
+}
+
+.logo-container {
+    /*contenedor del logo*/
+    text-align: center;
+    margin: 30px 0;
+}
+
+.logo-container img {
+    /*logo de la pagina*/
+    width: 800px;
+    height: 100px;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+#img2 {
+    /*imagen secundaria*/
+    width: 100%;
+    max-width: 600px;
+    border-radius: 16px;
+    margin: 20px 0;
+    box-shadow: var(--shadow);
+}
+
+h1,
+h2,
+h3 {
+    /*estilo de los encabezados*/
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent-gold);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    margin: 30px 0 15px;
+}
+
+
+/*encabezado de seccion*/
+
+h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+
+/*subencabezado de seccion*/
+
+.content-card {
+    /*contenedor de la informacion*/
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: var(--shadow);
+    border: 1px solid rgb(255, 106, 0);
+    margin-bottom: 30px;
+}
+
+p {
+    /*parrafo de texto*/
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+ul.feature-list {
+    /*lista de caracteristicas*/
+    list-style: none;
+    margin: 20px 0;
+}
+
+ul.feature-list li {
+    /*elementos de la lista*/
+    background: rgba(255, 215, 0, 0.05);
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    color: #fff;
+    position: relative;
+    padding-left: 45px;
+    border-left: 4px solid rgb(255, 42, 0);
+}
+
+ul.feature-list li::before {
+    /*icono de la lista*/
+    content: "💻";
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+footer {
+    /*pie de pagina*/
+    background-color: var(--nav-bg);
+    padding: 25px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 215, 0, 0.1);
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+
+/*osvaldo M. H*/
+
+
+/* Estilos de la página de contacto */
 
 :root {
     --nav-bg: #000;
-    --accent-gold: #fff;     
+    --accent-gold: #fff;
     --card-bg: #000;
     --text-main: #fff;
     --text-muted: #fff;
@@ -179,7 +236,9 @@ body {
     background: #fff;
 }
 
+
 /* Logo en escala de grises para que respete la paleta */
+
 .nav-icon {
     filter: grayscale(1);
 }
@@ -188,8 +247,10 @@ footer {
     border-top: 1px solid #fff;
 }
 
+
 /* Título de la página sobre fondo blanco */
-main > h2 {
+
+main>h2 {
     color: #000;
     text-shadow: none;
 }
@@ -201,7 +262,9 @@ main > h2 {
     margin: 0 auto 30px;
 }
 
+
 /* Dos columnas: datos a la izquierda, formulario a la derecha */
+
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1.4fr;
@@ -219,7 +282,9 @@ main > h2 {
     text-shadow: none;
 }
 
+
 /* Lista de datos */
+
 ul.contact-list li {
     background: transparent;
     border: 1px solid #fff;
