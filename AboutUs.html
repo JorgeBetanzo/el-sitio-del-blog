@@ -1,23 +1,20 @@
-
- <!DOCTYPE html>
-<html lang="es">    
+<!DOCTYPE html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - Stack Overflowers</title>
     <link href="style.css" rel="stylesheet">
-    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 </head>
 <body>
 
     <header>
-      
         <nav>
             <img src="Logo.jpg" alt="Stack Overflowers" class="nav-icon" style="display: flex; justify-content: space-between; align-items: center;" />
             <a href="Main.html">Inicio</a>
-            <a href="Contacto.html" >Contacto</a>
+            <a href="Contacto.html">Contacto</a>
             <a href="AboutUs.html" class="active">Sobre Nosotros</a>
-            
             <img src="Logo.jpg" alt="Stack Overflowers" class="nav-icon" style="display: flex; justify-content: space-between; align-items: center;" />
         </nav>
     </header>
@@ -26,68 +23,84 @@
         <img src="Img_about.jpg" alt="Stack Overflowers" />
     </div>
 
-    <main>
-        <section class="content-card">
-            <h2>Conoce</h2>
-            <h3>Stack Overflowers</h3>
-                
+    <!-- Contenedor de Bootstrap para las 3 columnas (2 + 8 + 2) -->
+    <div class="container-fluid">
+        <div class="row">
 
-<center><iframe align-items="center" width="560" height="315" src="https://www.youtube.com/embed/I14nsN3pNNQ?si=6n4iTfYjf354rkWW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen ></iframe></center>                         
-    
+            <!-- Lado izquierdo: Espacio reservado para futura publicidad (2 columnas) -->
+            <aside class="col-md-2 d-none d-md-block bg-light border-end p-3">
+                <p class="text-muted small">Espacio reservado para futura publicidad</p>
+            </aside>
 
-<ul class="feature-list">
-                <li>Stack Overflowers representa el aprendizaje constante y el conocimiento de nuevas tecnologías.</li>
-                <li>El nombre refleja soluciones estructuradas y eficientes.</li>
-                <li>La comunidad de Stack Overflowers fomenta el intercambio de conocimientos y la colaboración.</li>
-            </ul>
+            <!-- Contenido principal del sitio web (8 columnas en escritorio, 12 en móvil) -->
+            <main class="col-12 col-md-8 py-3">
+                <section class="content-card">
+                    <h2>Conoce</h2>
+                    <h3>Stack Overflowers</h3>
 
-            <p>
-                En Stack Overflowers: Existe una comunidad dedicada a compartir conocimientos y apoyar el crecimiento mutuo.
-            </p>
+                    <center>
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/I14nsN3pNNQ?si=6n4iTfYjf354rkWW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </center>
 
-            <div>
-              <center>
-                <img src="Img_about2.jpg" alt="Stack Overflowers" id="img2" />
-              </center>
-            </div>
+                    <ul class="feature-list">
+                        <li>Stack Overflowers representa el aprendizaje constante y el conocimiento de nuevas tecnologías.</li>
+                        <li>El nombre refleja soluciones estructuradas y eficientes.</li>
+                        <li>La comunidad de Stack Overflowers fomenta el intercambio de conocimientos y la colaboración.</li>
+                    </ul>
 
-            <p>
-                Stack Overflowers es un espacio donde la curiosidad y la pasión por la tecnología se encuentran. Aquí, los miembros pueden aprender, enseñar y colaborar en proyectos que impulsan la innovación y el desarrollo personal.
-            </p>
+                    <p>
+                        En Stack Overflowers: Existe una comunidad dedicada a compartir conocimientos y apoyar el crecimiento mutuo.
+                    </p>
 
-            
+                    <div>
+                        <center>
+                            <img src="Img_about2.jpg" alt="Stack Overflowers" id="img2" />
+                        </center>
+                    </div>
 
-            <h2>Visión</h2>
-            <p>
-                Ser la comunidad de desarrolladores más activa y colaborativa, donde el conocimiento se comparte libremente y se fomenta el crecimiento mutuo. 
-                Creando un entorno donde cada miembro pueda alcanzar su máximo potencial y contribuir al avance de la tecnología.
-            </p>
+                    <p>
+                        Stack Overflowers es un espacio donde la curiosidad y la pasión por la tecnología se encuentran. Aquí, los miembros pueden aprender, enseñar y colaborar en proyectos que impulsan la innovación y el desarrollo personal.
+                    </p>
 
-            <center>
-                <img src="/Pic/img_About3.jpg" alt="Stack Overflowers" id="img2" />
-              </center>
+                    <h2>Visión</h2>
+                    <p>
+                        Ser la comunidad de desarrolladores más activa y colaborativa, donde el conocimiento se comparte libremente y se fomenta el crecimiento mutuo.
+                        Creando un entorno donde cada miembro pueda alcanzar su máximo potencial y contribuir al avance de la tecnología.
+                    </p>
 
-            <h2>Misión</h2>
-            <p>
-                Formamos una comunidad de aprendizaje y colaboración, donde los desarrolladores pueden compartir conocimientos, resolver problemas y crecer profesionalmente.
-            </p>
-                  <center>
-                <img src="/Pic/iimg_about4.jpg" alt="Stack Overflowers" id="img2" />
-              </center>
-           
-            <p>
-                En nuestras sesiones, los miembros de la comunidad descubren que el desarrollo de software no solo es una actividad técnica, sino una experiencia llena de aprendizaje, colaboración y creatividad. Cada proyecto es una oportunidad para crecer y mejorar.
-            </p>
+                    <center>
+                        <img src="/Pic/img_About3.jpg" alt="Stack Overflowers" id="img2" />
+                    </center>
 
-          
-        </section>
-    </main>
+                    <h2>Misión</h2>
+                    <p>
+                        Formamos una comunidad de aprendizaje y colaboración, donde los desarrolladores pueden compartir conocimientos, resolver problemas y crecer profesionalmente.
+                    </p>
+
+                    <center>
+                        <img src="/Pic/img_about4.jpg" alt="Stack Overflowers" id="img2" />
+                    </center>
+
+                    <p>
+                        En nuestras sesiones, los miembros de la comunidad descubren que el desarrollo de software no solo es una actividad técnica, sino una experiencia llena de aprendizaje, colaboración y creatividad. Cada proyecto es una oportunidad para crecer y mejorar.
+                    </p>
+                </section>
+            </main>
+
+            <!-- Lado derecho: Espacio reservado para futuros artículos de noticias (2 columnas) -->
+            <aside class="col-md-2 d-none d-md-block bg-light border-start p-3">
+                <p class="text-muted small">Espacio reservado para futuros artículos de noticias</p>
+            </aside>
+
+        </div>
+    </div>
 
     <footer>
         <p>&copy; 2026 Stack Overflowers. Todos los derechos reservados.</p>
         <p>Diseñadores: Osvaldo M. H., Omar, Bryan</p>
-
     </footer>
-</body>
 
+    <!-- JS oficial de Bootstrap 5.3 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
 </html>
