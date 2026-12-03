@@ -65,11 +65,11 @@
                 <div class="card h-100 bg-dark text-white content-card">
                     <div class="card-body p-0">
                         <h3 class="mb-4" id="contact-form-title">Envíanos un mensaje</h3>
-                        <form action="#" method="POST">
+                        <form id="mensaje" action="#" method="POST">
                             <div class="form-group">
                                 <label for="name" class="form-label">Nombre</label>
-                                <input type="text" class="form-control" id="name" name="name"
-                                    placeholder="Tu nombre" required>
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Tu nombre"
+                                    required>
                             </div>
 
                             <div class="form-group">
@@ -96,8 +96,11 @@
 
                             <button type="submit" class="btn btn-send">Enviar mensaje</button>
                         </form>
+
+                        <div id="Mensajealerta" class="alert alert-success text-dark mt-3 d-none" role="alert">
+                            <p class="mb-0 fw-semibold">Mensaje enviado</p>
+                        </div>
                     </div>
-                </div>
             </section>
         </div>
     </main>
@@ -108,6 +111,7 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js">  </script>
 </body>
 
 </html>
