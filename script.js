@@ -1,17 +1,24 @@
+
 const contactoMensaje = document.getElementById("mensaje");
 const mensajeConfirmacion = document.getElementById("Mensajealerta");
 
 if (contactoMensaje && mensajeConfirmacion) {
-    contactoMensaje.addEventListener('submit', function(event) {
-        event.preventDefault(); 
-        
-        // Muestra la alerta quitando la clase d-none
-        mensajeConfirmacion.classList.remove('d-none'); 
-        contactoMensaje.reset();
+    const modalMensaje = new bootstrap.Modal(mensajeConfirmacion);
+    const botonEnviar = contactoMensaje.querySelector('[type="submit"]');
 
-        // Oculta la alerta nuevamente después de 4 segundos
-        setTimeout(() => {
-            mensajeConfirmacion.classList.add('d-none');
-        }, 4000);
+    contactoMensaje.addEventListener("submit", function(event) {
+        event.preventDefault();
+        modalMensaje.show();
+        contactoMensaje.reset();
+    });
+
+    mensajeConfirmacion.addEventListener("hide.bs.modal", function() {
+        if (mensajeConfirmacion.contains(document.activeElement)) {
+            document.activeElement.blur();
+        }
+    });
+
+    mensajeConfirmacion.addEventListener("hidden.bs.modal", function() {
+        botonEnviar.focus();
     });
 }
