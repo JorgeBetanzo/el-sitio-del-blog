@@ -1,295 +1,127 @@
-html {
-    height: 100%;
-    width: 100%;
-  }
+<!DOCTYPE html>
+<html lang="es">
 
-/*Osvaldo M. H*/
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Stack Overflowers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
 
-        :root {/*Variables de color y estilo*/
-            --bg-gradient: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);
-            --nav-bg: #0a2d61; /*0a2d61*/
-            --accent-gold: #ff5e00;
-            --text-main: #ffffff;
-            --text-muted: #ffffff;
-            --card-bg: #0a2d61;
-            --shadow: 0 10px 30px rgb(255, 255, 255);
-        }
+<body class="min-vh-100 d-flex flex-column" style="--bs-dark-rgb: 16, 26, 50;">
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="Main.html">
+                    <img src="Logo.jpg" alt="" width="40" height="40" class="nav-icon rounded-circle">
+                    <span>Stack Overflowers</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar" aria-expanded="false" aria-label="Abrir navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <div class="navbar-nav ms-auto">
+                        <a class="nav-link" href="Main.html">Inicio</a>
+                        <a class="nav-link active" href="Contacto.html" aria-current="page">Contacto</a>
+                        <a class="nav-link" href="AboutUs.html">Sobre Nosotros</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-        * { box-sizing: border-box; margin: 0; padding: 0; } /*Reseteo de margenes y paddings*/
+    <main class="flex-grow-1">
+        <h2>Contáctanos</h2>
+        <p class="contact-intro">
+            ¿Tienes una duda, una idea o quieres unirte a la comunidad? Escríbenos y te respondemos lo antes posible.
+        </p>
 
-        body {/*Estilo del cuerpo de la pagina*/
-            background:#7544e8;
-            font-family: 'Segoe UI', sans-serif;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
+        <div class="row g-4 contact-grid d-flex gap-0">
+            <section class="col-12 col-lg-5" aria-labelledby="contact-info-title">
+                <div class="card h-100 bg-dark text-white content-card">
+                    <div class="card-body p-0">
+                        <h3 class="mb-4" id="contact-info-title">Datos directos</h3>
+                        <ul class="list-group list-group-flush feature-list contact-list">
+                            <li class="list-group-item">
+                                <strong>Correo:</strong> hello@example.com
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Teléfono:</strong> +52 (555) 123-4567
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Dirección:</strong> Calle Web 123, Suite 100
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Horario:</strong> Lun–Vie, 9:00 – 17:00
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
 
-        header {/*barra de navegacion*/
-            background-color: var(--nav-bg);
-            box-shadow: var(--shadow);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
+            <section class="col-12 col-lg-7" aria-labelledby="contact-form-title">
+                <div class="card h-100 bg-dark text-white content-card">
+                    <div class="card-body p-0">
+                        <h3 class="mb-4" id="contact-form-title">Envíanos un mensaje</h3>
+                        <form id="mensaje" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Tu nombre"
+                                    required>
+                            </div>
 
-        nav {/*contenedor de los enlaces de navegacion*/
-            display: flex;
-            justify-content: end;
-            align-items: center;
-            padding: 15px 20px;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
+                            <div class="form-group">
+                                <label for="email" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="email" name="email"
+                                    placeholder="tu@correo.com" required>
+                            </div>
 
-        nav a {/*estilo de los enlaces de navegacion*/
-            color: var(--text-main);
-            text-decoration: none;
-            margin: 0 15px;
-            font-size: 17px;
-            font-weight: 600;
-            position: relative;
-            transition: color 0.3s ease;
-        }
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Asunto</label>
+                                <select class="form-select" id="subject" name="subject">
+                                    <option>Quiero unirme a la comunidad</option>
+                                    <option>Tengo una duda</option>
+                                    <option>Propuesta de colaboración</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
 
-        nav a:hover, nav a.active { color: var(--accent-gold); }/*efecto de hover y activo en los enlaces de navegacion*/
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="message" name="message" rows="5"
+                                    placeholder="¿En qué podemos ayudarte?" required></textarea>
+                            </div>
 
-        nav a::after {/*efecto de subrayado en los enlaces de navegacion*/
-            content: '';
-            position: absolute;
-            width: 0; height: 2px;
-            bottom: -5px; left: 0;
-            background-color: var(--accent-gold);
-            transition: width 0.3s ease;
-        }
+                            <button type="submit" class="btn btn-send">Enviar mensaje</button>
+                        </form>
 
-        nav a:hover::after, nav a.active::after { width: 100%; }/*efecto de subrayado en los enlaces de navegacion al hacer hover o estar activo*/
+                        <div class="modal fade" id="Mensajealerta" tabindex="-1"
+                            aria-labelledby="mensaje-confirmacion-titulo" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content bg-white text-black">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="mensaje-confirmacion-titulo">Mensaje enviado</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Cerrar"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+        </div>
+    </main>
 
-        .nav-icon {/*icono de la barra de navegacion*/
-            width: 40px; height: 40px;
-            border-radius: 50%;
-        }
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-1">&copy; 2026 Stack Overflowers. Todos los derechos reservados.</p>
+        <p class="mb-0">Diseñadores: Osvaldo M. H., Omar, Bryan, Jorge B.</p>
+    </footer>
 
-        main {/*contenedor*/
-            max-width: 1000px;
-            width: 100%;
-            margin: 0 auto;
-            padding: 40px 20px;
-            flex: 1;
-        }
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js">  </script>
+</body>
 
-        .logo-container {/*contenedor del logo*/
-            text-align: center;
-            margin: 30px 0;
-        }
+</html>
 
-        .logo-container img {/*logo de la pagina*/
-            width: 800px; height: 100px;
-          border-radius: 16px;
-            object-fit: cover;
-        }
-        #img2 {/*imagen secundaria*/
-            
-            width: 100%;
-            max-width: 600px;
-            border-radius: 16px;
-            margin: 20px 0;
-            box-shadow: var(--shadow);
-        }
-
-        h1, h2, h3 {/*estilo de los encabezados*/
-            font-family: 'Montserrat', sans-serif;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--accent-gold);
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
-            text-align: center;
-        }
-
-        h2 { font-size: 28px; margin: 30px 0 15px; }/*encabezado de seccion*/
-        h3 { font-size: 22px; margin-bottom: 20px; color: #fff; }/*subencabezado de seccion*/
-
-        .content-card {/*contenedor de la informacion*/
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 35px;
-            box-shadow: var(--shadow);
-            border: 1px solid rgb(255, 106, 0);
-            margin-bottom: 30px;
-        }
-
-        p {/*parrafo de texto*/
-            color: var(--text-muted);
-            line-height: 1.8;
-            font-size: 17px;
-            margin-bottom: 20px;
-        }
-
-        ul.feature-list {/*lista de caracteristicas*/
-            list-style: none;
-            margin: 20px 0;
-
-           
-        }
-
-        ul.feature-list li {/*elementos de la lista*/
-            background: rgba(255, 215, 0, 0.05);
-            padding: 15px 20px;
-            margin: 15px 0;
-            border-radius: 8px;
-            color: #fff;
-            position: relative;
-            
-            padding-left: 45px;
-            border-left: 4px solid rgb(255, 42, 0);
-        }
-
-        ul.feature-list li::before {/*icono de la lista*/
-          
-            content:"💻";
-            position: absolute;
-            left: 15px;
-            top: 50%;
-            transform: translateY(-50%);
-        }
-
-
-        footer {/*pie de pagina*/
-            background-color: #101A32;;
-            padding: 25px 20px;
-            text-align: center;
-            border-top: 1px solid rgba(255,215,0,0.1);
-            color: var(--text-muted);
-            font-size: 14px;
-        }
-  /*osvaldo M. H*/
-
- /* Estilos de la página de contacto */
-
-:root {
-    --nav-bg: #101A32;
-    --accent-gold: #fff;     
-    --card-bg: #000;
-    --text-main: #fff;
-    --text-muted: #fff;
-    --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-}
-
-body {
-    background: #f6f2f8;
-}
-
-/* Logo en escala de grises para que respete la paleta */
-.nav-icon {
-    filter: grayscale(1);
-}
-
-footer {
-    border-top: 1px solid #fff;
-}
-
-/* Título de la página sobre fondo blanco */
-main > h2 {
-    color: #101A32;
-    text-shadow: none;
-}
-
-.contact-intro {
-    text-align: center;
-    color: #101A32;
-    max-width: 600px;
-    margin: 0 auto 30px;
-}
-
-/* Dos columnas: datos a la izquierda, formulario a la derecha */
-.contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.4fr;
-    gap: 30px;
-    align-items: start;
-}
-
-.contact-grid .content-card {
-    margin-bottom: 0;
-    border: 2px solid #101A32;
-    background-color: #101A32;
-}
-
-.contact-grid h3 {
-    color: #fff;
-    text-shadow: none;
-}
-
-/* Lista de datos */
-ul.contact-list li {
-    background: transparent;
-    border: 1px solid #7544E8;
-    border-left: 4px solid #7544E8;
-}
-
-ul.contact-list li::before {
-    content: "■";
-    font-size: 12px;
-    color: #7544E8;
-}
-
-.form-group {
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    display: block;
-    color: #fff;
-    font-weight: 600;
-    margin-bottom: 8px;
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-    width: 100%;
-    padding: 12px 14px;
-    border: 2px solid #fff;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 16px;
-    background: #fff;
-    color: #101A32;
-}
-
-.form-group textarea {
-    resize: vertical;
-    min-height: 120px;
-}
-
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: 3px solid #7544E8;
-    outline-offset: 3px;
-}
-
-.btn-send {
-    width: 100%;
-    padding: 14px;
-    border: 2px solid #7544E8;
-    border-radius: 8px;
-    background: #7544E8;
-    color: #fff;
-    font-size: 17px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background 0.3s ease, color 0.3s ease;
-}
-
-.btn-send:hover,
-.btn-send:focus-visible {
-    background: #000;
-    color: #fff;
-}
-
-@media (max-width: 800px) {
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-}
