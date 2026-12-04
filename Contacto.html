@@ -65,11 +65,11 @@
                 <div class="card h-100 bg-dark text-white content-card">
                     <div class="card-body p-0">
                         <h3 class="mb-4" id="contact-form-title">Envíanos un mensaje</h3>
-                        <form action="#" method="POST">
+                        <form id="mensaje" action="#" method="POST">
                             <div class="form-group">
                                 <label for="name" class="form-label">Nombre</label>
-                                <input type="text" class="form-control" id="name" name="name"
-                                    placeholder="Tu nombre" required>
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Tu nombre"
+                                    required>
                             </div>
 
                             <div class="form-group">
@@ -96,8 +96,20 @@
 
                             <button type="submit" class="btn btn-send">Enviar mensaje</button>
                         </form>
+
+                        <div class="modal fade" id="Mensajealerta" tabindex="-1"
+                            aria-labelledby="mensaje-confirmacion-titulo" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content bg-white text-black">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="mensaje-confirmacion-titulo">Mensaje enviado</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Cerrar"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                </div>
             </section>
         </div>
     </main>
@@ -108,6 +120,7 @@
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js">  </script>
 </body>
 
 </html>

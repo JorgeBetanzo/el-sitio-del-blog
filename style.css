@@ -1,3 +1,4 @@
+
 html {
     height: 100%;
     width: 100%;
@@ -18,7 +19,7 @@ html {
         * { box-sizing: border-box; margin: 0; padding: 0; } /*Reseteo de margenes y paddings*/
 
         body {/*Estilo del cuerpo de la pagina*/
-            background:#ffeeeea7;
+            background:#7544e8;
             font-family: 'Segoe UI', sans-serif;
             min-height: 100vh;
             display: flex;
@@ -293,3 +294,4 @@ ul.contact-list li::before {
         grid-template-columns: 1fr;
     }
 }
+
