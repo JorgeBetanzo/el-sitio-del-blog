@@ -1,4 +1,3 @@
-
 html {
     height: 100%;
     width: 100%;
@@ -293,10 +292,4 @@ ul.contact-list li::before {
     .contact-grid {
         grid-template-columns: 1fr;
     }
-}
-
-#Mensajealerta p {
-    color: #0f5132; 
-    margin-bottom: 0;
-    font-weight: 600;
 }
