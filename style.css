@@ -295,3 +295,8 @@ ul.contact-list li::before {
     }
 }
 
+#Mensajealerta p {
+    color: #0f5132; 
+    margin-bottom: 0;
+    font-weight: 600;
+}
